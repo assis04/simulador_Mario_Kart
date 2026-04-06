@@ -1,0 +1,12 @@
+{
+  "name": "simulador_mario_kart",
+  "version": "1.0.0",
+  "description": " Simulador de Mario Kart ",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
